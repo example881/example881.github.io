@@ -1,0 +1,10 @@
+---
+title: "Example Jones"
+image: profile.jpg
+about:
+  template: jolla
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/example881
+---

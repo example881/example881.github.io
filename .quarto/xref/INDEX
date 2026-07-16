@@ -1,0 +1,20 @@
+{
+  "resume.qmd": {
+    "resume.html": "0bfa75c0"
+  },
+  "posts/post-with-code/index.qmd": {
+    "index.html": "33e1ac4e"
+  },
+  "posts/welcome/index.qmd": {
+    "index.html": "4f084669"
+  },
+  "projects.qmd": {
+    "projects.html": "930ff712"
+  },
+  "index.qmd": {
+    "index.html": "dca6c68b"
+  },
+  "about.qmd": {
+    "about.html": "bbb3a70d"
+  }
+}
